@@ -2,7 +2,7 @@
 A web-based Hospital Management System built with React, Node.js and MySQL.
 
 ## Modules
--planning and UI module
+- Planning & UI Design
 - Patient Management
 - Appointment Scheduling
 - EMR & Doctor Management
